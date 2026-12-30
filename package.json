@@ -1,0 +1,11 @@
+{
+  "name": "claude-in-zen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code in the Zen browser, in any of your containers. No extension, no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "claude-in-zen": "bin/claude-in-zen.mjs" },
+  "scripts": { "test": "node --test test/unit.test.mjs", "test:zen": "node --test test/zen.test.mjs" }
+}
